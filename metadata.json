@@ -1,0 +1,6 @@
+{
+  "name": "Rinto — رينتو",
+  "description": "Hybrid motorcycle rental platform in Al Mukalla, Hadhramaut — hourly & distance rentals, 6-photo live inspection, GPS geofencing, 70/30 owner marketplace, and isolated accounting ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
